@@ -1,0 +1,51 @@
+version: 1
+
+# Converted from Zenodo record 15126322 (https://zenodo.org/records/15126322).
+project:
+  id: isp-park-2025-emotion-recognition-llms
+  title: "Toward Advancing Emotion Recognition in LLMs: A Comparative Study of Prompt Strategies, Few-Shot Learning, and Model Ensembling"
+  doi: 10.5281/zenodo.15126322
+  date: 2025-04-28
+  authors:
+  - name:
+      given: "Jungjoon"
+      family: "Park"
+    orcid: 0000-0002-2944-0697
+    affiliations:
+    - "Neuromatch Academy, Neuromatch, Inc."
+    # roles: from the CRediT sheet
+  - name:
+      given: "Nikoo"
+      family: "Mashayekh Esfahan"
+    orcid: 0009-0001-5715-5738
+    affiliations:
+    - "Neuromatch Academy, Neuromatch, Inc."
+    # roles: from the CRediT sheet
+  - name:
+      given: "Arasu"
+      family: "Narayan"
+    orcid: 0009-0007-0502-422X
+    affiliations:
+    - "Oracle Healthcare, Washington, United States"
+    # roles: from the CRediT sheet
+  keywords:
+  - "Emotion Recognition"
+  - "Large Language Models (LLMs)"
+  - "Prompt Engineering"
+  - "Few-Shot Learning"
+  - "Model Ensembling"
+  github: https://github.com/impact-scholars/park-2025-emotion-recognition-llms
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/M7DXlHnzP_k?feature=shared
+  - file: "ISP2025-Emotion-Recognition-LLMs-code.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/M7DXlHnzP_k?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
