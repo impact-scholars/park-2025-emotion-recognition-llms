@@ -1,33 +1,62 @@
 version: 1
 
-# Your paper's metadata. Fill in the form below; do not add `extends:`.
-# https://scholar.nexus/oaktree-sapling/start/paper
+# Converted from Zenodo record 15126322 (https://zenodo.org/records/15126322): manuscript PDF,
+# supplementary PDF, figure and supplementary figure, public summary comic, CRediT sheet and code.
 project:
-  # An id unique in the journal.
-  # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: isp-park-2025-emotion-recognition-llms
+  title: "Toward Advancing Emotion Recognition in LLMs: A Comparative Study of Prompt Strategies, Few-Shot Learning, and Model Ensembling"
+  doi: 10.5281/zenodo.15126322
+  date: 2025-04-28
+  authors:
+  - name: Jungjoon Park
+    orcid: 0000-0002-2944-0697
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name:
+      given: Nikoo
+      family: Mashayekh Esfahan
+      literal: Nikoo Mashayekh Esfahan
+    orcid: 0009-0001-5715-5738
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Supervision, Writing - original draft, Writing - review & editing]
+  - name: Arasu Narayan
+    orcid: 0009-0007-0502-422X
+    email: arasu.narayan@gmail.com
+    corresponding: true
+    affiliations:
+    - Oracle Healthcare, Washington, United States
+    - Northeastern University, Washington, United States
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization]
+  keywords:
+  - Emotion Recognition
+  - Large Language Models (LLMs)
+  - Prompt Engineering
+  - Few-Shot Learning
+  - Model Ensembling
   github: https://github.com/impact-scholars/park-2025-emotion-recognition-llms
-  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
-    - bib.bib
+  - bib.bib
+  toc:
+  - file: index.md
+  - file: supplementary.md
+  exports:
+  - format: typst
+    id: typst-pdf
+    articles:
+    - file: index.md
+      title:
+    - file: supplementary.md
+      title:
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/M7DXlHnzP_k?feature=shared
+  - file: ISP2025-Emotion-Recognition-LLMs-code.zip
+    title: Code
+  - file: ISP2025-Emotion-Recognition-LLMs-summary-public.png
+    title: Summary for the general public (comic)
   options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
+    youtube: https://youtu.be/M7DXlHnzP_k?feature=shared
     oaktree-sapling:
       edition: isp-micropublication-2024
