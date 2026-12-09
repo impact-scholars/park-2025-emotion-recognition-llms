@@ -6,6 +6,12 @@ acknowledgements: |
   This work was supported by Neuromatch Academy through the Impact Scholars Program. A special thanks to Dr. Arasu Narayan for his essential guidance and assistance during this journey. His mentoring has played a crucial role in shaping our comprehension and progress, and his ongoing support has been a significant source of inspiration. We are genuinely thankful for the chance to gain knowledge from such a motivating mentor.
 ---
 
++++ {"part": "summary"}
+
+![A six-panel comic. A cartoon researcher at a computer showing an F1 score of 62%: "Wow, you predict emotions without being trained?" Talking to a sad-looking colleague: "With real examples, model's really feeling now." In a suit, with the score at 73.2%: "The model's getting better with increasing size and information." "I'm satisfied now." The colleague: "Why do prediction scores differ by emotion?" A skeptical character beside GPT-4o, Claude 3.5 and Qwen 2.5 14B: "Combining these? That's smart... too smart." A glowing brain: "Ensemble + RAG, 78.4% F1. The final form." Caption: "Prompts aren't just instructions, they're emotional codes. Feed your model persona, definitions, few-shots and context."](ISP2025-Emotion-Recognition-LLMs-summary-public.png)
+
++++
+
 # Introduction
 
 Emotion recognition is essential for advancing human–computer interactions in fields such as virtual assistants, mental health tracking, and social robotics [@lefter2024]. Earlier approaches used manually engineered features and classical classifiers, which often failed to generalize across diverse texts [@asghar2017; @berka2020; @hung2023]. The advent of LLMs, such as GPT [@openai2024] and LLaMa [@touvron2023], has transformed the field by leveraging comprehensive pretraining on vast text corpora, enabling these models to capture subtle emotional nuances [@annepaka2025].
